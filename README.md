@@ -10,7 +10,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.5-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-5-646cff?logo=vite&logoColor=white)](https://vite.dev)
 [![Tailwind](https://img.shields.io/badge/Tailwind-3-38bdf8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-[![Charts](https://img.shields.io/badge/charts-hand--rolled%20SVG-f59e0b)](#)
+[![Charts](https://img.shields.io/badge/charts-hand--rolled%20SVG-f59e0b)](src/components/charts)
 
 </div>
 
