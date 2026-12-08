@@ -5,7 +5,7 @@
 **A security operations workspace built around the four questions a security team actually asks.**
 
 [![CI](https://github.com/Sleigh-stack/SENTINEL/actions/workflows/ci.yml/badge.svg)](https://github.com/Sleigh-stack/SENTINEL/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-not%20selected-6b7280.svg)](#license)
+[![License](https://img.shields.io/badge/license-MIT-3da639.svg)](LICENSE)
 [![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.5-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-5-646cff?logo=vite&logoColor=white)](https://vite.dev)
@@ -325,8 +325,7 @@ accessible, and any change to the data model must keep the estate deterministic.
 
 ## License
 
-No license has been selected for this repository, so all rights are reserved. Open an issue if you need a
-specific license for reuse.
+[MIT](LICENSE) © 2026 Vedant.
 
 ---
 
